@@ -1,0 +1,9 @@
+
+.movie-card {
+    display: flex;
+    margin: 25px;
+}
+
+.info {
+    margin: 10px;
+}
